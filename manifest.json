@@ -1,0 +1,10 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.1.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v2/update_v1.1.0.zip",
+    "sizeBytes":  1226732,
+    "sha256":  "ba2925be09ffc38ada62dff12d4d0c7c996a7ea72c461f91ed54cdb80c97ce7f",
+    "notes":  "v1.0.0 - Quebrada do Relo 3D Mobile APK com Atualizacao OTA via GitHub",
+    "mandatory":  true,
+    "updatedAt":  "2026-11-27T18:13:29.7941647-03:00"
+}
