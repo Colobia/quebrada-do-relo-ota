@@ -1,10 +1,10 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.5.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v6/update_v1.5.0.zip",
-    "sizeBytes":  2134610,
-    "sha256":  "2e525076beafa58b2707e202b23637fb479c04e9772a74d6a2e73ec7f5f9a964",
-    "notes":  "v1.0.0 - Quebrada do Relo 3D Mobile APK com Atualizacao OTA via GitHub",
+    "versionCode":  8,
+    "versionName":  "1.7.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v8/update_v1.7.0.zip",
+    "sizeBytes":  2141649,
+    "sha256":  "d936bc34bd11338ba38d241a9824acc735017e8c4ceddc8bd4d94e33ca08918c",
+    "notes":  "v1.6.0: Serra real linha com linha (gruda e faisca), aparo pela rabiola, fatiamento no meio com re-aparo de rabiolas, bots pipeiros animados tirando relo entre si com pipas mais altas, bico e enverga 3D reais nas pipas, menus 100% opacos sem sobreposicao e 60 FPS liso no celular",
     "mandatory":  true,
-    "updatedAt":  "2026-11-27T19:39:19.6074115-03:00"
+    "updatedAt":  "2026-11-27T20:32:22.4566247-03:00"
 }
