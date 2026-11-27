@@ -1,10 +1,10 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.9.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v10/update_v1.9.0.zip",
-    "sizeBytes":  2141873,
-    "sha256":  "1ab4a5fa0211ec3a8d45a9884adf8e19e034e48305795567b2ad7d6d10c07efa",
-    "notes":  "v1.9.0: Camera reta (corrigido bug de lado), maos e carretilha visiveis, raia em losango sem quadrado preto, pre-compilacao WebGL e remocao de blur no HUD para tirar todo o lag ao entrar na partida",
+    "versionCode":  11,
+    "versionName":  "1.10.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v11/update_v1.10.0.zip",
+    "sizeBytes":  2141850,
+    "sha256":  "f28cf5ac3ef9a142c014513816891de3a2c6031b437a628f80c54ac1002eaa9f",
+    "notes":  "v1.10.0: Corrigido caminho e chroma-key das maos com carretilha (hands_cutout.jpg), linha saindo do dedo ate a pipa, zero alocacao na rabiola e camera/losango corrigidos",
     "mandatory":  true,
-    "updatedAt":  "2026-11-27T20:40:28.9933684-03:00"
+    "updatedAt":  "2026-11-27T20:45:44.5566065-03:00"
 }
