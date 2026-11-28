@@ -1,10 +1,10 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.14.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v15/update_v1.14.0.zip",
-    "sizeBytes":  2141930,
-    "sha256":  "2cb7b0c5ae3c69785332d189d3be15603cae86b05517efe7d5ff4d2dd62c8acb",
-    "notes":  "v1.14.0: Rabiolas realistas em curva suave (jogador e bots), pipas dos bots orientadas corretamente pro pipeiro, e desbico real com controle fluido no alto",
+    "versionCode":  16,
+    "versionName":  "1.15.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v16/update_v1.15.0.zip",
+    "sizeBytes":  2142029,
+    "sha256":  "55c30a8fce1444e49d03ed64401d689b25e0de5ebacc42eca7c5113fe31eb627",
+    "notes":  "v1.15.0: Pipas visiveis e nitidas mesmo longe no alto (escala por distancia), GPU warm-up no loading e canvas da linha otimizado para tirar o lag ao apertar JOGAR",
     "mandatory":  true,
-    "updatedAt":  "2026-11-28T11:42:19.9526798-03:00"
+    "updatedAt":  "2026-11-28T11:44:27.6307521-03:00"
 }
