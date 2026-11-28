@@ -1,10 +1,10 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.12.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v13/update_v1.12.0.zip",
-    "sizeBytes":  2141645,
-    "sha256":  "d253846a8691f52f003f91c72f3c4f3ccd5f164c0ca011207b34b17ac88b1382",
-    "notes":  "v1.12.0: Removidas varetas de enverga duplicadas nas pipas e peixinhos, removida animacao amarela da linha no relo, e controle/desbico suave no alto testado e aprovado",
+    "versionCode":  14,
+    "versionName":  "1.13.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v14/update_v1.13.0.zip",
+    "sizeBytes":  2141640,
+    "sha256":  "8490bfed77ba8ff44af53793d40db720658f175a8e69c97a44c41b720be43db6",
+    "notes":  "v1.13.0: Corrigido bug da rabiola e fitinhas sumindo no alto (frustumCulled=false na rabiola, fitinhas e linhas)",
     "mandatory":  true,
-    "updatedAt":  "2026-11-28T11:31:23.8707638-03:00"
+    "updatedAt":  "2026-11-28T11:36:58.5115504-03:00"
 }
