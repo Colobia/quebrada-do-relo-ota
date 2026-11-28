@@ -1,10 +1,10 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.11.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v12/update_v1.11.0.zip",
-    "sizeBytes":  2141902,
-    "sha256":  "fa60a75e865523f301d1b2fe644b594c2c4b68b6fbaec9ce1d4a2aac2bbb6e45",
-    "notes":  "v1.11.0: Removido o buraco preto no ceu (skyGeo 290 + far 620), bico e enverga das pipas limpos sem varetas duplicadas, e velocidade dos relos/bots ajustada para serra real linha com linha",
+    "versionCode":  13,
+    "versionName":  "1.12.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v13/update_v1.12.0.zip",
+    "sizeBytes":  2141645,
+    "sha256":  "d253846a8691f52f003f91c72f3c4f3ccd5f164c0ca011207b34b17ac88b1382",
+    "notes":  "v1.12.0: Removidas varetas de enverga duplicadas nas pipas e peixinhos, removida animacao amarela da linha no relo, e controle/desbico suave no alto testado e aprovado",
     "mandatory":  true,
-    "updatedAt":  "2026-11-27T21:13:46.5891475-03:00"
+    "updatedAt":  "2026-11-28T11:31:23.8707638-03:00"
 }
