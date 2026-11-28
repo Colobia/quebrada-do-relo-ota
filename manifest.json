@@ -1,10 +1,10 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.13.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v14/update_v1.13.0.zip",
-    "sizeBytes":  2141640,
-    "sha256":  "8490bfed77ba8ff44af53793d40db720658f175a8e69c97a44c41b720be43db6",
-    "notes":  "v1.13.0: Corrigido bug da rabiola e fitinhas sumindo no alto (frustumCulled=false na rabiola, fitinhas e linhas)",
+    "versionCode":  15,
+    "versionName":  "1.14.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v15/update_v1.14.0.zip",
+    "sizeBytes":  2141930,
+    "sha256":  "2cb7b0c5ae3c69785332d189d3be15603cae86b05517efe7d5ff4d2dd62c8acb",
+    "notes":  "v1.14.0: Rabiolas realistas em curva suave (jogador e bots), pipas dos bots orientadas corretamente pro pipeiro, e desbico real com controle fluido no alto",
     "mandatory":  true,
-    "updatedAt":  "2026-11-28T11:36:58.5115504-03:00"
+    "updatedAt":  "2026-11-28T11:42:19.9526798-03:00"
 }
