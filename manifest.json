@@ -1,10 +1,10 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.15.0",
-    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v16/update_v1.15.0.zip",
-    "sizeBytes":  2142029,
-    "sha256":  "55c30a8fce1444e49d03ed64401d689b25e0de5ebacc42eca7c5113fe31eb627",
-    "notes":  "v1.15.0: Pipas visiveis e nitidas mesmo longe no alto (escala por distancia), GPU warm-up no loading e canvas da linha otimizado para tirar o lag ao apertar JOGAR",
+    "versionCode":  17,
+    "versionName":  "1.16.0",
+    "zipUrl":  "https://github.com/Colobia/quebrada-do-relo-ota/releases/download/ota-v17/update_v1.16.0.zip",
+    "sizeBytes":  2142052,
+    "sha256":  "406f0429225928df34383c621c23243edb15a90a63c808d9906400305664f6b3",
+    "notes":  "v1.16.0: Rabiola presa exatamente na ponta inferior de todas as pipas, raias e peixinhos usando localToWorld e escala real",
     "mandatory":  true,
-    "updatedAt":  "2026-11-28T11:44:27.6307521-03:00"
+    "updatedAt":  "2026-11-28T11:47:13.9563322-03:00"
 }
